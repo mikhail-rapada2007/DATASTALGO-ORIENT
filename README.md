@@ -75,6 +75,7 @@ some skills:
 -do not remove error lines make them into comments
 -ctrl + d to replace every same word
 
+
 # Second Lesson
 made screens folder and put homescreen.jsx. put the images in the public and the products.js in src 
 
@@ -87,4 +88,23 @@ single, quote, double quote, and back ticks, back ticks render $ as a function a
 search for cdnjs. font-awesome to borrow icons and paste the link in index.html. remove referrer, integrity, policy etc.
 
 
+# Third Lesson
+December 14, 2026
+From last meeting we did components, assets, and screens
 
+one screen, one route. using react-router
+
+npm install react-router-dom react-router-bootstrap
+
+then
+import react router in app jsx
+
+
+<Router> now contains the entire header to footer  in app jsx.
+
+Router 
+Routes -> combination of routes
+Route 
+
+<Routes>
+   <Route path="/" element={<HomeScreen />} exact />
