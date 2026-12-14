@@ -106,5 +106,23 @@ Router
 Routes -> combination of routes
 Route 
 
+
+
+Product screen
+above the return is 
+
+const { id } = useParams();
+const proudct = products.find((p) => p._id === id);
+
+12 columns 
+
+
+
 <Routes>
    <Route path="/" element={<HomeScreen />} exact />
+
+
+you can use link conytainer that basically 
+
+
+
