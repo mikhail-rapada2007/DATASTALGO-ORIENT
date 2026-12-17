@@ -122,7 +122,35 @@ const proudct = products.find((p) => p._id === id);
    <Route path="/" element={<HomeScreen />} exact />
 
 
+
 you can use link conytainer that basically 
+
+
+
+
+
+NEW LESSON - BACKEND
+API - group of endpoints . it has no dependent ui.
+
+
+when you make something, make it scaleable to many people (vertical and horizontal). what is scaleable.
+vertical - upgrade features only. vertical is preferred.
+horizontal - add new features. horizontal scaling is add8ng new instance. if more concurrent users.
+
+backt to backend
+
+API - anyone can use. spotify has a music player api
+first make VENV
+same root as frontend
+create venv: python -m venv .venv
+then activate it
+
+install django using pip install django
+make project: django-admin startproject backend
+cd backend and runserver to check if it is running
+
+going back apps are like lego whoch builds the website
+
 
 
 
