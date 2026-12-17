@@ -151,6 +151,10 @@ cd backend and runserver to check if it is running
 
 going back apps are like lego whoch builds the website
 
+make an app called base
+
+make urls
+
 
 
 
