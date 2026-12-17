@@ -154,6 +154,21 @@ going back apps are like lego whoch builds the website
 make an app called base
 
 make urls
+include it in apps
+
+
+
+
+pipinstall djangorestframework
+and in views 
+
+from rest framework decorators mport api view
+
+from rest framework responde omport response
+
+
+@api_view([get])
+put it on top of def in views 
 
 
 
